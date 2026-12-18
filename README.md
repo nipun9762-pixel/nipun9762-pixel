@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Nipun Dhananjaya
 
-### Information Systems Engineering Undergraduate | Software Developer | Business & Systems Enthusiast
+### Information Technology Undergraduate | Software Developer | Business & Systems Enthusiast | Buisness analyst
 
 I'm an Information Systems Engineering undergraduate at **Sri Lanka Institute of Information Technology (SLIIT)**, passionate about building technology-driven solutions that solve real-world business problems.
 
