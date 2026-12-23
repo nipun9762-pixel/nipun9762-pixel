@@ -2,7 +2,7 @@
 
 ### Information Technology Undergraduate | Software Developer | Business & Systems Enthusiast | Buisness analyst
 
-I'm an Information Systems Engineering undergraduate at **Sri Lanka Institute of Information Technology (SLIIT)**, passionate about building technology-driven solutions that solve real-world business problems.
+I'm an Information Technology undergraduate at **Sri Lanka Institute of Information Technology (SLIIT)**, passionate about building technology-driven solutions that solve real-world business problems.
 
 I enjoy working at the intersection of **software engineering, business analysis, information systems, and AI-driven automation**.
 
